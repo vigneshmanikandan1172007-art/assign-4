@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <meta name="description"
+          content="Real-time weather dashboard using a public REST API">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Weather Dashboard</h1>
+
+        <p>
+            Search for the current weather of any city.
+        </p>
+    </header>
+
+
+    <main>
+
+        <!-- Search Section -->
+
+        <section class="search-section">
+
+            <h2>Search Weather</h2>
+
+            <div class="search-box">
+
+                <label for="cityInput">
+                    Enter City Name
+                </label>
+
+                <div class="input-group">
+
+                    <input
+                        type="text"
+                        id="cityInput"
+                        placeholder="Example: Chennai"
+                        autocomplete="off"
+                    >
+
+                    <button id="searchBtn">
+                        Search
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Loading -->
+
+        <div
+            id="loading"
+            class="loading"
+            aria-live="polite">
+
+            Loading...
+
+        </div>
+
+
+        <!-- Error -->
+
+        <div
+            id="errorMessage"
+            class="error"
+            role="alert">
+
+        </div>
+
+
+        <!-- Weather Dashboard -->
+
+        <section
+            id="weatherSection"
+            class="weather-section"
+            aria-live="polite">
+
+            <h2 id="cityName">
+                Weather Information
+            </h2>
+
+
+            <div class="weather-grid">
+
+                <article class="weather-card">
+
+                    <h3>Temperature</h3>
+
+                    <p id="temperature">
+                        --
+                    </p>
+
+                </article>
+
+
+                <article class="weather-card">
+
+                    <h3>Humidity</h3>
+
+                    <p id="humidity">
+                        --
+                    </p>
+
+                </article>
+
+
+                <article class="weather-card">
+
+                    <h3>Wind Speed</h3>
+
+                    <p id="windSpeed">
+                        --
+                    </p>
+
+                </article>
+
+
+                <article class="weather-card">
+
+                    <h3>Weather</h3>
+
+                    <p id="weatherDescription">
+                        --
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            &copy; 2026 Vignesh | Weather Dashboard
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
